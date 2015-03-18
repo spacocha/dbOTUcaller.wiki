@@ -1,4 +1,5 @@
 ### Getting Started
+
 1. Install the proper python modules and accessory programs
 
 a. python/2.7.3 (version 2.7 matters)
