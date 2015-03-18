@@ -14,7 +14,7 @@ i. git (it's ok to not have git, but using git makes it easier to get changes an
 
 j. Commonly, a system administrator will be able to install these and make them available. Some times this requires additional steps ("module add python/2.7.3" before running, etc.)
 
-### Test by trying to call each of the different commands, by starting python and trying to import
+### Test installation
 
 a. In python, "import rpy2" and if it fails, you have not set up python correctly
 
